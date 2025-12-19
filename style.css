@@ -1,0 +1,73 @@
+h1{
+    border: 10px solid yellow;
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+body{
+    font-size: 50px;
+}
+.container{
+    border: 10px solid green;
+    height: 1000px;
+    width: 900px;
+    display: grid;
+    /* grid-template-columns: 100px 400px 100px; */
+    /* grid-template-columns: 1fr; */
+    /* grid-template-rows: 200px  300px 100px; */
+    /* grid-template-rows: 1fr 1fr; */
+    /* repeat is also another property in grid */
+     /* grid-template-columns: repeat(3,150px);   */
+      /* justify-content: center;== it mean align content horizontaly  */
+      /* align-content:== vertically; */
+     /* align-items: center; */
+    /* column-gap: 60px; */
+    /* row-gap: 40px; */
+    /* place-content: center; */
+    /* place-items:end ; */
+    /* gap: 50px; */
+    grid-template-areas:"header header header"
+                         "sidebar main main"
+                         "footer footer footer";
+                         
+    /* row and column gap are equally given in GAP property */
+}
+/* fr--fractional unit---depends on viewport */
+.container div{
+    border: 10px solid yellowgreen;
+}
+/* item-- positioning the grid item=it mean position the any item at any point like item1 to item3 as so */
+/* 1) line base placement---- */
+.item1{
+    background-color: blueviolet;
+    color: black;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* grid column----start line number/end line number  */
+    /* grid-column: 2/4; */
+    /* grid-row: 1/4; */
+    /* grid-column: 2/span 2;
+    grid-row: 1/span 3; */
+    /* align-self: end; */
+    /* justify-self: center; */
+    grid-area: "header";
+}
+/* positioning property is */
+/* 2) Grid area */
+/* make a layout by grid area */
+/* alignment */
+/* aligning the items in grid */
+.item2{
+    grid-area: "sidebar";
+    background-color: brown;
+    color: antiquewhite;
+}
+.item3{
+    grid-area: "main";
+    background-color: hotpink;
+    color: aliceblue;
+}
+.item4{
+    grid-area: "footer";
+    background-color:khaki;
+    color: white;
+}

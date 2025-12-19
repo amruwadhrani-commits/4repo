@@ -1,0 +1,45 @@
+h1{
+    background-color: cornflowerblue;
+    color: aliceblue;
+    font-size: 45px;
+}
+body{
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.container{
+    border: 10px solid blue;
+    width: 1000px;
+    height: 1000px;
+    display: grid;
+}
+.item1{
+    border: 10px solid green;
+    background-color: fuchsia;
+    color: brown;
+}
+.item2{
+    border: 10px solid yellow;
+    background-color: red;
+    color: blue;
+}
+.item3{
+    border: 10px solid firebrick;
+    background-color: green;
+    color: yellowgreen;
+}
+.item4{
+    border: 10px solid yellowgreen;
+    background-color: coral;
+    color: darkblue;
+}
+.item5{
+    border: 10px solid palevioletred;
+    background-color: deepskyblue;
+    color: black;
+}
+.item6{
+    border: 10px solid purple;
+    background-color: lawngreen;
+    color: cornflowerblue;
+}
